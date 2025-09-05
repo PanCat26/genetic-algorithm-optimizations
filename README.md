@@ -2,7 +2,7 @@
 
 This project implements and compares different Genetic Algorithm (GA) configurations for optimizing two benchmark functions: the 2D Rastrigin function and the Schaffer N.2 function.
 
-A detailed report can be found in the Report.pdf file.
+The Report.pdf file contains a deep-dive paper.
 
 ## Functions
 
